@@ -104,4 +104,8 @@ Third-party services (Google, Microsoft, OpenAI, MyMemory) have their own terms.
 
 ## 🙌 Credits
 
-Built by [Avdhesh](https://github.com/avdhesh000) as part of the CodeAlpha internship (Task 1: Language Translation Tool). Fonts: Inter and Doto (SIL Open Font License). Built with React, Vite and Tailwind CSS.
+**Idea, direction and testing:** [Avdhesh](https://github.com/avdhesh000). He decided what Sutra should do, how it should look and feel, tested it on real devices, and deployed it.
+
+**AI assistance:** Much of the code was written with the help of an AI assistant (Claude, by Anthropic), working from Avdhesh's instructions and feedback.
+
+Built as part of the CodeAlpha internship (Task 1: Language Translation Tool). Fonts: Inter and Doto (SIL Open Font License). Built with React, Vite and Tailwind CSS.

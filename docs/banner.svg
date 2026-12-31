@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+<rect width="1200" height="300" rx="28" fill="#0b0b0c"/>
+<circle cx="212.0" cy="150.0" r="9" fill="#ececec" opacity="0.35"/><circle cx="203.7" cy="181.0" r="9" fill="#ececec" opacity="0.45"/><circle cx="181.0" cy="203.7" r="9" fill="#ececec" opacity="0.55"/><circle cx="150.0" cy="212.0" r="9" fill="#ececec" opacity="0.65"/><circle cx="119.0" cy="203.7" r="9" fill="#ececec" opacity="0.75"/><circle cx="96.3" cy="181.0" r="9" fill="#ececec" opacity="0.85"/><circle cx="88.0" cy="150.0" r="9" fill="#ececec" opacity="0.35"/><circle cx="96.3" cy="119.0" r="9" fill="#ececec" opacity="0.45"/><circle cx="119.0" cy="96.3" r="9" fill="#ececec" opacity="0.55"/><circle cx="150.0" cy="88.0" r="9" fill="#ececec" opacity="0.65"/><circle cx="181.0" cy="96.3" r="9" fill="#ececec" opacity="0.75"/><circle cx="203.7" cy="119.0" r="9" fill="#ececec" opacity="0.85"/><circle cx="150" cy="150" r="24" fill="#ec3a40"/>
+<text x="290" y="170" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="104" font-weight="800" fill="#ececec" letter-spacing="10">SUTRA</text>
+<text x="294" y="226" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="34" fill="#8f9096" letter-spacing="3">Speak. Understood.</text>
+</svg>

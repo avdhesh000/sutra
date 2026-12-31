@@ -27,17 +27,22 @@
 | 📴 **Offline packs** | Download language pairs once (Chrome or Edge on PC). |
 | 💾 **Backup and restore** | History, settings and usage in one file. |
 | 📲 **Installable** | Works as an app on PC, Android and iPhone. |
+| ⚡ **Engine switcher** | Change engine from the home screen and see each one's response time. |
+| 📊 **Usage meter** | Track how much of the free MyMemory limit you have used today. |
 
 ## 🔄 How it works
 
 ```mermaid
-flowchart LR
-  A["🎙️ You speak"] --> B["Text"]
-  B --> C{"Engine"}
-  C -->|free| D["On-device or MyMemory"]
-  C -->|your key| E["Google · Microsoft · OpenAI · Gemini · Custom"]
-  D --> F["🔊 Translation, read aloud"]
-  E --> F
+flowchart TD
+  A["🎙️ You speak or type"] --> B["Text"]
+  B --> M{"Engine you chose"}
+  M -->|Auto| C{"On-device pair available?"}
+  C -->|yes| D["On-device<br/>free · private · offline"]
+  C -->|no| E["MyMemory<br/>free web service · small daily limit"]
+  M -->|your key| F["Google · Microsoft · OpenAI · Gemini · Custom"]
+  D --> G["🔊 Translation, read aloud"]
+  E --> G
+  F --> G
 ```
 
 ## 🔐 Your key never leaves your browser
@@ -72,7 +77,7 @@ Open <http://localhost:5173>. The microphone works on `localhost` and on any `ht
 | Engine | Cost | Notes |
 |---|---|---|
 | On-device | Free | Private. Chrome or Edge on a computer. Works offline after a pack download. |
-| MyMemory | Free | Any browser. Small daily limit. |
+| MyMemory | Free | Free web service, works in any browser. About 5,000 characters a day, shown as a percentage in the app. |
 | [Google Translate](https://console.cloud.google.com/apis/credentials) | Your key | Best all-round quality. |
 | [Microsoft Translator](https://portal.azure.com/) | Your key | Has a free tier. |
 | [OpenAI](https://platform.openai.com/api-keys) | Your key | AI models, natural phrasing. |

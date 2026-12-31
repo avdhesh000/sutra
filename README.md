@@ -104,8 +104,30 @@ Third-party services (Google, Microsoft, OpenAI, MyMemory) have their own terms.
 
 ## 🙌 Credits
 
-**Idea, direction and testing:** [Avdhesh](https://github.com/avdhesh000). He decided what Sutra should do, how it should look and feel, tested it on real devices, and deployed it.
+<table>
+<tr>
+<td align="center" width="50%">
+<h3>🧑‍💻 Avdhesh</h3>
+Idea · Design direction<br>Testing on real devices · Deployment
+</td>
+<td align="center" width="50%">
+<h3>🤖 Claude (AI)</h3>
+Coding assistant<br>Wrote and refined code from Avdhesh's instructions
+</td>
+</tr>
+</table>
 
-**AI assistance:** Much of the code was written with the help of an AI assistant (Claude, by Anthropic), working from Avdhesh's instructions and feedback.
+```mermaid
+flowchart LR
+  I["💡 Idea<br/>Avdhesh"] --> P["💬 Instructions<br/>Avdhesh"] --> C["⌨️ Code draft<br/>Claude (AI)"] --> T["🧪 Tests on PC and phone<br/>Avdhesh"] --> L["🚀 Live"]
+  T -. "this looks wrong, fix it" .-> P
+```
 
-Built as part of the CodeAlpha internship (Task 1: Language Translation Tool). Fonts: Inter and Doto (SIL Open Font License). Built with React, Vite and Tailwind CSS.
+<p>
+  <img alt="React" src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61dafb">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-20232a?logo=vite&logoColor=ffd62e">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-20232a?logo=tailwindcss&logoColor=38bdf8">
+  <img alt="Built with AI assistance" src="https://img.shields.io/badge/built%20with-AI%20assistance-ec3a40">
+</p>
+
+CodeAlpha internship · Task 1: Language Translation Tool · Fonts: Inter and Doto (SIL Open Font License)
